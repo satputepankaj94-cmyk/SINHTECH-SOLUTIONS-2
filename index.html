@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SinhTech Solutions | Websites, Applications &amp; AI Chatbots</title>
+  <meta name="description" content="SinhTech Solutions builds professional websites, custom applications, and AI-powered WhatsApp chatbot solutions for businesses.">
+  <meta name="keywords" content="SinhTech Solutions, website development, application development, WhatsApp chatbot development, digital services, custom software">
+  <meta name="author" content="SinhTech Solutions">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SinhTech Solutions | Websites, Applications &amp; AI Chatbots">
+  <meta property="og:description" content="Turning Ideas Into Powerful Digital Solutions. Professional websites, custom applications, and AI-powered WhatsApp chatbot solutions.">
+  <meta property="og:image" content="assets/images/logo.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Typography: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- External Stylesheets (Relative paths) -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       SECTION 1: NAVIGATION BAR
+       ======================================================================== -->
+  <header class="site-header" role="banner">
+    <div class="container nav-wrap">
+      <!-- Logo / Wordmark -->
+      <a href="#home" class="brand" aria-label="SinhTech Solutions Home">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+            <rect width="36" height="36" rx="8" fill="#071426"/>
+            <rect x="0.75" y="0.75" width="34.5" height="34.5" rx="7.25" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+            <path d="M26 10H14C11.7909 10 10 11.7909 10 14C10 16.2091 11.7909 18 14 18H22C24.2091 18 26 19.7909 26 22C26 24.2091 24.2091 26 22 26H10" stroke="url(#logo_grad_nav)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="26" cy="10" r="2.5" fill="#2878F0"/>
+            <circle cx="10" cy="26" r="2.5" fill="#F59A35"/>
+            <defs>
+              <linearGradient id="logo_grad_nav" x1="10" y1="10" x2="26" y2="26" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2878F0"/>
+                <stop offset="0.5" stop-color="#38BDF8"/>
+                <stop offset="1" stop-color="#F59A35"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="brand-titles">
+          <span class="brand-name">SinhTech</span>
+          <span class="brand-sub">Solutions</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="nav-links" role="navigation" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#process" class="nav-link">Our Process</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Header Action -->
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-primary btn-sm">
+          Get Started
+          <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Drawer">
+    <div class="mobile-nav-list">
+      <a href="#home" class="mobile-nav-item">Home <span>01</span></a>
+      <a href="#services" class="mobile-nav-item">Services <span>02</span></a>
+      <a href="#pricing" class="mobile-nav-item">Pricing <span>03</span></a>
+      <a href="#about" class="mobile-nav-item">About Us <span>04</span></a>
+      <a href="#process" class="mobile-nav-item">Our Process <span>05</span></a>
+      <a href="#why-us" class="mobile-nav-item">Why Choose Us <span>06</span></a>
+      <a href="#contact" class="mobile-nav-item">Contact <span>07</span></a>
+    </div>
+    <div style="padding-top: var(--space-6);">
+      <a href="#contact" class="btn btn-primary btn-lg" style="width: 100%;">
+        Get Started
+      </a>
+      <div style="text-align: center; font-size: 0.8125rem; color: var(--color-muted-text); margin-top: var(--space-3);">
+        sinhtech.team@gmail.com
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ======================================================================
+         SECTION 2: HERO SECTION
+         ====================================================================== -->
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <div class="hero-content">
+            <div class="hero-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>SinhTech Solutions &bull; Digital Division</span>
+            </div>
+
+            <h1 class="hero-title">
+              Turning Ideas Into <span class="accent">Powerful Digital Solutions.</span>
+            </h1>
+
+            <p class="hero-desc">
+              We help businesses move forward with professional websites, custom applications, and intelligent AI-powered solutions.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary btn-lg">
+                Start Your Project
+                <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="#services" class="btn btn-secondary btn-lg">
+                Explore Our Services
+              </a>
+            </div>
+
+            <!-- Pillars -->
+            <div class="hero-pillars-row">
+              <div class="pillar-col">
+                <span class="pillar-tag">Pillar 01</span>
+                <span class="pillar-title">Websites</span>
+              </div>
+              <div class="pillar-col">
+                <span class="pillar-tag">Pillar 02</span>
+                <span class="pillar-title">Custom Apps</span>
+              </div>
+              <div class="pillar-col">
+                <span class="pillar-tag">Pillar 03</span>
+                <span class="pillar-title">AI Chatbots</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual: Engineering Cockpit (Explicitly sized elements) -->
+          <div class="hero-visual">
+            <div class="hero-visual-card">
+              <div class="cockpit-bar">
+                <div class="window-dots" aria-hidden="true">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                </div>
+                <div class="cockpit-title">sinhtech-solutions-engine.v1.0</div>
+              </div>
+
+              <div class="cockpit-content">
+                <!-- Row 1: Web -->
+                <div class="cockpit-item">
+                  <div class="item-left">
+                    <div class="item-icon" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    </div>
+                    <div class="item-info">
+                      <div class="item-name">High-Performance Websites</div>
+                      <div class="item-sub">Responsive &bull; Clean Architecture</div>
+                    </div>
+                  </div>
+                  <span class="item-badge">Online</span>
+                </div>
+
+                <!-- Row 2: Apps -->
+                <div class="cockpit-item">
+                  <div class="item-left">
+                    <div class="item-icon orange" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+                    </div>
+                    <div class="item-info">
+                      <div class="item-name">Custom Applications</div>
+                      <div class="item-sub">Scalable Web &amp; Mobile Workflows</div>
+                    </div>
+                  </div>
+                  <span class="item-badge" style="color: var(--color-orange);">Ready</span>
+                </div>
+
+                <!-- Row 3: Chatbots -->
+                <div class="cockpit-item">
+                  <div class="item-left">
+                    <div class="item-icon green" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    </div>
+                    <div class="item-info">
+                      <div class="item-name">AI WhatsApp Chatbots</div>
+                      <div class="item-sub">24/7 Automated Enquiry Handling</div>
+                    </div>
+                  </div>
+                  <span class="item-badge" style="color: var(--color-whatsapp);">Active</span>
+                </div>
+
+                <!-- Telemetry box -->
+                <div class="cockpit-terminal">
+                  <div class="terminal-line">
+                    <span>DEPLOYMENT STATUS:</span>
+                    <span class="terminal-val active">READY FOR PRODUCTION</span>
+                  </div>
+                  <div class="terminal-line">
+                    <span>BRAND TAGLINE:</span>
+                    <span class="terminal-val">INNOVATE &bull; AUTOMATE &bull; GROW</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3: SERVICES ("What We Build")
+         ====================================================================== -->
+    <section class="services-section" id="services">
+      <div class="container">
+        
+        <div class="section-header text-center reveal-on-scroll">
+          <span class="section-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            Our Core Services
+          </span>
+          <h2>What We Build</h2>
+          <p class="section-subtitle">
+            Practical digital solutions designed to help businesses move forward.
+          </p>
+        </div>
+
+        <!-- SERVICE 01: Website Development -->
+        <article class="service-card reveal-slide-left">
+          <div class="service-grid">
+            <div class="service-info-col">
+              <span class="service-number">SERVICE 01 / CORE SERVICE</span>
+              <h3 class="service-title">Website Development</h3>
+              <p class="service-description">
+                Modern, responsive, and high-performance websites designed to strengthen your digital presence.
+              </p>
+              
+              <div class="service-offerings-wrap">
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Business Websites
+                </span>
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Landing Pages
+                </span>
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Portfolio Websites
+                </span>
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  E-commerce Websites
+                </span>
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Responsive Website Design
+                </span>
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Website Redesign
+                </span>
+              </div>
+
+              <div>
+                <a href="#contact" class="btn btn-outline btn-sm">
+                  Enquire About Websites
+                  <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Visual 1 -->
+            <div class="service-visual-col">
+              <div class="browser-preview-frame">
+                <div class="browser-header-bar">
+                  <div class="window-dots" aria-hidden="true">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                  </div>
+                  <div class="browser-url-pill">https://client-business.sinhtech.solutions</div>
+                </div>
+                <div class="browser-mock-body">
+                  <div class="mock-strip w-40"></div>
+                  <div class="mock-strip w-75"></div>
+                  <div class="mock-strip w-60"></div>
+                  <div class="mock-cards-row">
+                    <div class="mock-card">
+                      <div class="mock-strip w-60"></div>
+                      <div class="mock-strip w-40"></div>
+                    </div>
+                    <div class="mock-card">
+                      <div class="mock-strip w-60"></div>
+                      <div class="mock-strip w-40"></div>
+                    </div>
+                    <div class="mock-card">
+                      <div class="mock-strip w-60"></div>
+                      <div class="mock-strip w-40"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SERVICE 02: Application Development -->
+        <article class="service-card reveal-slide-right">
+          <div class="service-grid reversed">
+            <div class="service-info-col">
+              <span class="service-number">SERVICE 02 / CORE SERVICE</span>
+              <h3 class="service-title">Application Development</h3>
+              <p class="service-description">
+                Custom digital applications designed around your business requirements, workflows, and future growth.
+              </p>
+              
+              <div class="service-offerings-wrap">
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Web Applications
+                </span>
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Mobile Applications
+                </span>
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Business Applications
+                </span>
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Custom Software Solutions
+                </span>
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Dashboard Development
+                </span>
+              </div>
+
+              <div>
+                <a href="#contact" class="btn btn-outline btn-sm">
+                  Enquire About Applications
+                  <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Visual 2 -->
+            <div class="service-visual-col">
+              <div class="app-stack-preview">
+                <div class="app-stack-tile">
+                  <div class="tile-left">
+                    <div class="tile-icon">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 19 21 12 17 5 21 12 2"/></svg>
+                    </div>
+                    <div>
+                      <div class="tile-title">Operations Dashboard</div>
+                      <div class="tile-sub">Web Application Core</div>
+                    </div>
+                  </div>
+                  <div class="tile-status"><span class="pulse-dot"></span> Active</div>
+                </div>
+
+                <div class="app-stack-tile">
+                  <div class="tile-left">
+                    <div class="tile-icon" style="color: var(--color-orange); background: var(--color-orange-subtle);">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                    </div>
+                    <div>
+                      <div class="tile-title">Mobile Application Client</div>
+                      <div class="tile-sub">Cross-Platform Sync</div>
+                    </div>
+                  </div>
+                  <div class="tile-status"><span class="pulse-dot"></span> Synced</div>
+                </div>
+
+                <div class="app-stack-tile">
+                  <div class="tile-left">
+                    <div class="tile-icon" style="color: #10B981; background: rgba(16, 185, 129, 0.15);">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                    </div>
+                    <div>
+                      <div class="tile-title">Custom Software Engine</div>
+                      <div class="tile-sub">Business Automation Logic</div>
+                    </div>
+                  </div>
+                  <div class="tile-status"><span class="pulse-dot"></span> Connected</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SERVICE 03: AI-Powered WhatsApp Chatbot Development -->
+        <article class="service-card reveal-slide-left">
+          <div class="service-grid">
+            <div class="service-info-col">
+              <span class="service-number">SERVICE 03 / CORE SERVICE</span>
+              <h3 class="service-title">AI-Powered WhatsApp Chatbot Development</h3>
+              <p class="service-description">
+                Intelligent WhatsApp chatbot solutions that help businesses communicate with customers and automate routine conversations.
+              </p>
+              
+              <div class="service-offerings-wrap">
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Automated Customer Support
+                </span>
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Business Enquiry Handling
+                </span>
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Lead Collection
+                </span>
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  AI-Powered Conversations
+                </span>
+                <span class="offering-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Business Workflow Automation
+                </span>
+              </div>
+
+              <div>
+                <a href="#contact" class="btn btn-outline btn-sm">
+                  Enquire About Chatbots
+                  <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Visual 3: WhatsApp Simulator -->
+            <div class="service-visual-col">
+              <div class="whatsapp-simulator" role="region" aria-label="Interactive WhatsApp Simulator">
+                <div class="simulator-top">
+                  <div class="sim-user-box">
+                    <div class="sim-avatar" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                      <span class="sim-online"></span>
+                    </div>
+                    <div>
+                      <div class="sim-meta-name">SinhTech Assistant</div>
+                      <div class="sim-meta-status">Online &bull; Automated 24/7</div>
+                    </div>
+                  </div>
+                  <span class="sim-badge">Live Demo</span>
+                </div>
+
+                <div class="sim-screen" id="chatScreen">
+                  <div class="sim-bubble bot">
+                    Hello! Welcome to SinhTech Solutions. How can we assist your business today?
+                    <div class="bubble-time">Just now</div>
+                  </div>
+                  <div class="sim-typing" id="simTyping">
+                    <span class="dot-bounce"></span>
+                    <span class="dot-bounce"></span>
+                    <span class="dot-bounce"></span>
+                  </div>
+                </div>
+
+                <div class="sim-chips-bar">
+                  <button type="button" class="sim-chip" data-prompt="Website Development">Websites</button>
+                  <button type="button" class="sim-chip" data-prompt="Application Development">Custom Apps</button>
+                  <button type="button" class="sim-chip" data-prompt="WhatsApp Chatbots">WhatsApp AI</button>
+                  <button type="button" class="sim-chip" data-prompt="Project Process">Process</button>
+                </div>
+
+                <div class="sim-input-row">
+                  <input type="text" class="sim-field" id="chatField" placeholder="Type a message or click a topic..." aria-label="Simulated message input">
+                  <button type="button" class="sim-send" id="chatSendBtn" aria-label="Send message">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION: PRICING ("Transparent Pricing. Powerful Solutions.")
+         ====================================================================== -->
+    <section class="pricing-section" id="pricing">
+      <div class="container">
+        
+        <div class="section-header text-center reveal-on-scroll">
+          <span class="section-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="1" x2="12" y2="23"></line>
+              <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+            Transparent Pricing
+          </span>
+          <h2>Transparent Pricing. Powerful Solutions.</h2>
+          <p class="section-subtitle">
+            Explore our starting prices and find the right digital solution for your business. Every project is different, so final pricing depends on your requirements.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          
+          <!-- PRICING CARD 1: Website Development -->
+          <div class="pricing-card reveal-on-scroll stagger-delay-1">
+            <div class="pricing-card-header">
+              <span class="pricing-tier-tag">Core Service</span>
+              <h3 class="pricing-title">Website Development</h3>
+              <p class="pricing-desc">
+                High-performance websites tailored to build credibility, engage visitors, and convert leads.
+              </p>
+            </div>
+
+            <div class="pricing-price-box">
+              <span class="price-prefix">Starting From</span>
+              <div class="price-amount">
+                <span class="currency">₹</span>
+                <span class="val">2,999</span>
+              </div>
+              <span class="price-condition">*Base package &bull; Scaled per scope</span>
+            </div>
+
+            <div class="pricing-divider"></div>
+
+            <div class="pricing-features-wrap">
+              <div class="features-label">Included Features:</div>
+              <ul class="pricing-feature-list">
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Responsive Website Design</span>
+                </li>
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Modern UI</span>
+                </li>
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Essential Website Pages</span>
+                </li>
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Contact Form</span>
+                </li>
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Basic SEO Setup</span>
+                </li>
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Mobile-Friendly Layout</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="pricing-action">
+              <a href="#contact" class="btn btn-outline btn-block pricing-cta-btn" data-service="Website Development">
+                Get Website Quote
+                <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- PRICING CARD 2: Application Development (Featured) -->
+          <div class="pricing-card featured reveal-on-scroll stagger-delay-2">
+            <div class="featured-badge-pill">Custom Systems</div>
+            <div class="pricing-card-header">
+              <span class="pricing-tier-tag accent-orange">Custom Systems</span>
+              <h3 class="pricing-title">Application Development</h3>
+              <p class="pricing-desc">
+                Custom web and mobile applications designed around your business workflows and future growth.
+              </p>
+            </div>
+
+            <div class="pricing-price-box">
+              <span class="price-prefix">Starting From</span>
+              <div class="price-amount">
+                <span class="currency">₹</span>
+                <span class="val">7,999</span>
+              </div>
+              <span class="price-condition">*Base package &bull; Scaled per scope</span>
+            </div>
+
+            <div class="pricing-divider"></div>
+
+            <div class="pricing-features-wrap">
+              <div class="features-label">Included Features:</div>
+              <ul class="pricing-feature-list">
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Custom Application Development</span>
+                </li>
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>User Interface Design</span>
+                </li>
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Core Application Features</span>
+                </li>
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Responsive Experience</span>
+                </li>
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Basic Testing</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="pricing-action">
+              <a href="#contact" class="btn btn-primary btn-block pricing-cta-btn" data-service="Application Development">
+                Get App Quote
+                <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- PRICING CARD 3: AI WhatsApp Chatbot -->
+          <div class="pricing-card reveal-on-scroll stagger-delay-3">
+            <div class="pricing-card-header">
+              <span class="pricing-tier-tag accent-green">24/7 Automation</span>
+              <h3 class="pricing-title">AI WhatsApp Chatbot</h3>
+              <p class="pricing-desc">
+                Intelligent conversational agents that automate customer communication and enquiry qualification.
+              </p>
+            </div>
+
+            <div class="pricing-price-box">
+              <span class="price-prefix">Starting From</span>
+              <div class="price-amount">
+                <span class="currency">₹</span>
+                <span class="val">4,999</span>
+              </div>
+              <span class="price-condition">*Base package &bull; Scaled per scope</span>
+            </div>
+
+            <div class="pricing-divider"></div>
+
+            <div class="pricing-features-wrap">
+              <div class="features-label">Included Features:</div>
+              <ul class="pricing-feature-list">
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>WhatsApp Chatbot Setup</span>
+                </li>
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Automated Responses</span>
+                </li>
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Basic Conversation Flow</span>
+                </li>
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Business Enquiry Handling</span>
+                </li>
+                <li class="feature-item">
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Initial Testing</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="pricing-action">
+              <a href="#contact" class="btn btn-outline btn-block pricing-cta-btn" data-service="AI-Powered WhatsApp Chatbot Development">
+                Get Chatbot Quote
+                <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- PRICING CONDITIONS & CUSTOM QUOTE BANNER -->
+        <div class="pricing-conditions-card reveal-on-scroll">
+          <div class="conditions-header">
+            <div class="conditions-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            </div>
+            <div>
+              <h4 class="conditions-title">Important Pricing &amp; Scope Guidelines</h4>
+              <p class="conditions-subtitle">
+                Clear expectations are the foundation of successful software engineering. Please review our baseline terms:
+              </p>
+            </div>
+          </div>
+
+          <div class="conditions-grid">
+            <div class="condition-item">
+              <span class="condition-marker">01</span>
+              <div>
+                <strong>Starting From Baseline:</strong> All listed prices represent starting base rates. Final quotation depends on your exact business requirements, custom features, and project scope.
+              </div>
+            </div>
+            <div class="condition-item">
+              <span class="condition-marker">02</span>
+              <div>
+                <strong>External &amp; Infrastructure Costs:</strong> Domain registration, cloud hosting, third-party API usage (e.g. Meta WhatsApp Business API charges, OpenAI tokens), and paid subscriptions are charged separately.
+              </div>
+            </div>
+            <div class="condition-item">
+              <span class="condition-marker">03</span>
+              <div>
+                <strong>Milestone Delivery:</strong> Packages include defined iterative milestones, quality testing, and agreed review rounds. Unlimited revisions or open-ended ongoing support are not included.
+              </div>
+            </div>
+            <div class="condition-item">
+              <span class="condition-marker">04</span>
+              <div>
+                <strong>Feature Alignment:</strong> Listed features indicate standard capability sets. Exact inclusions for your specific deliverables are confirmed in your signed project statement of work.
+              </div>
+            </div>
+          </div>
+
+          <div class="conditions-footer-bar">
+            <div class="conditions-footer-text">
+              <strong>Need a customized, multi-service, or enterprise solution?</strong> We build bespoke software tailored to your specific workflows.
+            </div>
+            <a href="#contact" class="btn btn-secondary btn-sm pricing-custom-quote-btn" data-service="Website Development">
+              Request Custom Quotation
+              <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 4: WHY CHOOSE SINHTECH SOLUTIONS? ("Technology With Purpose.")
+         ====================================================================== -->
+    <section class="why-section" id="why-us">
+      <div class="container">
+        
+        <div class="section-header text-center reveal-on-scroll">
+          <span class="section-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            Our Philosophy
+          </span>
+          <h2>Technology With Purpose.</h2>
+          <p class="section-subtitle">
+            We believe technology should solve real problems and create meaningful value.
+          </p>
+        </div>
+
+        <div class="principles-row">
+          <!-- 1 -->
+          <div class="principle-box reveal-scale-in stagger-delay-1">
+            <div class="principle-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 class="principle-heading">Innovation First</h3>
+            <p class="principle-copy">
+              Explore modern technologies to create useful digital solutions that give businesses a solid technical advantage.
+            </p>
+          </div>
+
+          <!-- 2 -->
+          <div class="principle-box reveal-scale-in stagger-delay-2">
+            <div class="principle-icon-wrap" aria-hidden="true" style="color: var(--color-orange); background: var(--color-orange-subtle); border-color: rgba(245, 154, 53, 0.25);">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3 class="principle-heading">Practical Solutions</h3>
+            <p class="principle-copy">
+              Focus on solving actual business problems rather than adding unnecessary complexity or trendy gimmicks.
+            </p>
+          </div>
+
+          <!-- 3 -->
+          <div class="principle-box reveal-scale-in stagger-delay-3">
+            <div class="principle-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="principle-heading">Customer-Focused Development</h3>
+            <p class="principle-copy">
+              Understand client requirements before building, aligning every screen and feature with real operational workflows.
+            </p>
+          </div>
+
+          <!-- 4 -->
+          <div class="principle-box reveal-scale-in stagger-delay-4">
+            <div class="principle-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3 class="principle-heading">Scalable Technology</h3>
+            <p class="principle-copy">
+              Create solutions that can evolve with business needs, accommodating new users, products, and features cleanly.
+            </p>
+          </div>
+
+          <!-- 5 -->
+          <div class="principle-box reveal-scale-in stagger-delay-5" style="grid-column: span 2;">
+            <div class="principle-icon-wrap" aria-hidden="true" style="color: #10B981; background: rgba(16, 185, 129, 0.15); border-color: rgba(16, 185, 129, 0.25);">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+            </div>
+            <h3 class="principle-heading">Continuous Improvement</h3>
+            <p class="principle-copy">
+              Keep improving through feedback, testing, and learning. We maintain rigorous standards and dependable post-launch support.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 5: OUR DEVELOPMENT PROCESS ("From Idea to Execution.")
+         ====================================================================== -->
+    <section class="process-section" id="process">
+      <div class="container">
+        
+        <div class="section-header text-center reveal-on-scroll">
+          <span class="section-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+            Methodology
+          </span>
+          <h2>From Idea to Execution.</h2>
+          <p class="section-subtitle">
+            A disciplined four-step development process focused on quality, communication, and clear delivery.
+          </p>
+        </div>
+
+        <div class="process-steps-grid">
+          <!-- Step 1 -->
+          <div class="step-card reveal-on-scroll stagger-delay-1">
+            <div class="step-counter">01</div>
+            <h3 class="step-heading">DISCOVER</h3>
+            <p class="step-text">
+              Understand the client's business, requirements, goals, and challenges.
+            </p>
+            <div class="step-footer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Requirements alignment
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="step-card reveal-on-scroll stagger-delay-2">
+            <div class="step-counter">02</div>
+            <h3 class="step-heading">PLAN</h3>
+            <p class="step-text">
+              Define the project scope, design direction, technology choices, and development strategy.
+            </p>
+            <div class="step-footer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Architecture &amp; design roadmap
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="step-card reveal-on-scroll stagger-delay-3">
+            <div class="step-counter">03</div>
+            <h3 class="step-heading">BUILD</h3>
+            <p class="step-text">
+              Design, develop, test, and refine the proposed solution across devices and screen sizes.
+            </p>
+            <div class="step-footer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Testing &amp; QA verification
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="step-card reveal-on-scroll stagger-delay-4">
+            <div class="step-counter">04</div>
+            <h3 class="step-heading">DELIVER</h3>
+            <p class="step-text">
+              Launch the completed project and provide the support agreed upon with the client.
+            </p>
+            <div class="step-footer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Deployment &amp; agreed support
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 6: ABOUT US ("A New Beginning. A Bigger Vision.")
+         ====================================================================== -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-box reveal-on-scroll">
+          <div class="about-info">
+            <span class="section-badge" style="align-self: flex-start;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+              Company Background
+            </span>
+
+            <h2 class="about-title">A New Beginning. A Bigger Vision.</h2>
+
+            <p class="about-main-text">
+              SinhTech Solutions is a growing digital services initiative under SinhTech. We are beginning with website development, application development, and AI-powered chatbot solutions. Our vision is to make modern technology more accessible and useful for businesses through practical, innovative, and customer-focused digital solutions.
+            </p>
+
+            <p class="about-sub-text">
+              As the digital branch of SinhTech, we focus specifically on software engineering and digital products, distinct from SinhTech Agriculture. We are committed to craft, direct communication, and building scalable foundations that help businesses grow.
+            </p>
+
+            <div>
+              <a href="#contact" class="btn btn-secondary btn-sm">
+                Discuss Your Ideas With Us
+              </a>
+            </div>
+          </div>
+
+          <!-- Evolution roadmap -->
+          <div class="about-evolution">
+            <div class="evolution-header">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="12 8 8 12 12 16 12 8"/></svg>
+              <span>Development Focus</span>
+            </div>
+
+            <div class="evolution-list">
+              <div class="evolution-item">
+                <span class="status-badge">Active</span>
+                <div class="evolution-info">
+                  <div class="evolution-name">Website Development</div>
+                  <div class="evolution-desc">Modern, high-performance web solutions</div>
+                </div>
+              </div>
+
+              <div class="evolution-item">
+                <span class="status-badge">Active</span>
+                <div class="evolution-info">
+                  <div class="evolution-name">Application Development</div>
+                  <div class="evolution-desc">Custom web &amp; mobile digital software</div>
+                </div>
+              </div>
+
+              <div class="evolution-item">
+                <span class="status-badge">Active</span>
+                <div class="evolution-info">
+                  <div class="evolution-name">AI WhatsApp Chatbots</div>
+                  <div class="evolution-desc">Automated business enquiry management</div>
+                </div>
+              </div>
+
+              <div class="evolution-item">
+                <span class="status-badge future">Planned</span>
+                <div class="evolution-info">
+                  <div class="evolution-name">AI Automation &amp; Intelligent Agents</div>
+                  <div class="evolution-desc">Advanced workflow intelligence</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 7: PROJECT CALL TO ACTION ("Have an Idea? Let's Build It.")
+         ====================================================================== -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-banner reveal-scale-in">
+          <div class="cta-wrap">
+            <span class="section-badge" style="border-color: rgba(40, 120, 240, 0.4);">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              Ready To Collaborate
+            </span>
+            <h2 class="cta-heading">Have an Idea? Let's Build It.</h2>
+            <p class="cta-text">
+              Tell us what you want to create. Let's turn your idea into a practical digital solution.
+            </p>
+            <div class="cta-buttons">
+              <a href="#contact" class="btn btn-orange btn-lg">
+                Discuss Your Project
+                <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary btn-lg">
+                Contact Us
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 8: CONTACT AND PROJECT ENQUIRY ("Let's Talk About Your Project.")
+         ====================================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        
+        <div class="section-header text-center reveal-on-scroll">
+          <span class="section-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Get In Touch
+          </span>
+          <h2>Let's Talk About Your Project.</h2>
+          <p class="section-subtitle">
+            Reach out via our enquiry form below or connect with our team directly.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          
+          <!-- Contact Info Column -->
+          <div class="contact-side-info reveal-slide-left">
+            <div>
+              <h3 style="margin-bottom: var(--space-2);">Official Direct Channels</h3>
+              <p style="font-size: 0.9375rem; color: var(--color-muted-text);">
+                We respond promptly to all legitimate project discussions and technical inquiries.
+              </p>
+            </div>
+
+            <div class="contact-cards-list">
+              <!-- Email Card -->
+              <div class="contact-box">
+                <div class="box-left">
+                  <div class="box-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  </div>
+                  <div class="box-meta">
+                    <span class="box-label">Email</span>
+                    <a href="mailto:sinhtech.team@gmail.com" class="box-value">sinhtech.team@gmail.com</a>
+                  </div>
+                </div>
+                <button type="button" class="copy-button copy-email-btn" data-email="sinhtech.team@gmail.com" aria-label="Copy email address to clipboard">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  Copy
+                </button>
+              </div>
+
+              <!-- Instagram Card -->
+              <div class="contact-box">
+                <div class="box-left">
+                  <div class="box-icon instagram" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  </div>
+                  <div class="box-meta">
+                    <span class="box-label">Instagram</span>
+                    <a href="https://www.instagram.com/sinh_techofficial/" target="_blank" rel="noopener noreferrer" class="box-value">@sinh_techofficial</a>
+                  </div>
+                </div>
+                <a href="https://www.instagram.com/sinh_techofficial/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  Visit
+                </a>
+              </div>
+
+              <!-- WhatsApp Quick Action -->
+              <div class="contact-box">
+                <div class="box-left">
+                  <div class="box-icon" style="color: var(--color-whatsapp); background: rgba(37, 211, 102, 0.15);" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  </div>
+                  <div class="box-meta">
+                    <span class="box-label">WhatsApp</span>
+                    <a href="https://wa.me/919371360241?text=Hello%20SinhTech%20Solutions,%20I%20would%20like%20to%20discuss%20a%20digital%20project." target="_blank" rel="noopener noreferrer" class="box-value">+91 93713 60241</a>
+                  </div>
+                </div>
+                <a href="https://wa.me/919371360241?text=Hello%20SinhTech%20Solutions,%20I%20would%20like%20to%20discuss%20a%20digital%20project." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
+                  Chat Now
+                </a>
+              </div>
+            </div>
+
+            <!-- Transparency notice -->
+            <div style="background: var(--color-surface); padding: var(--space-5); border-radius: var(--radius-lg); border: 1px solid var(--border-subtle);">
+              <div style="font-size: 0.75rem; font-family: var(--font-mono); color: var(--color-electric-blue); text-transform: uppercase; margin-bottom: 4px;">Honest Collaboration</div>
+              <p style="font-size: 0.8125rem; color: var(--color-muted-text); line-height: 1.5;">
+                Every project begins with transparent scoping, straightforward timelines, and clear deliverables agreed upon before work starts.
+              </p>
+            </div>
+          </div>
+
+          <!-- Professional Enquiry Form -->
+          <div class="form-card reveal-slide-right">
+            <div class="form-header-box">
+              <h3 class="form-heading">Send Project Enquiry</h3>
+              <p class="form-subtext">Fill in your requirements below to begin our conversation.</p>
+            </div>
+
+            <form id="enquiryForm" novalidate>
+              <!-- Field 1: Full Name -->
+              <div class="input-group">
+                <label for="fullName" class="input-label">
+                  <span>Full Name <span class="req">*</span></span>
+                </label>
+                <input type="text" id="fullName" name="fullName" class="input-field" placeholder="e.g. Rahul Sharma" required aria-required="true" aria-describedby="nameError">
+                <span class="field-error-msg" id="nameError" role="alert"></span>
+              </div>
+
+              <!-- Field 2: Email Address -->
+              <div class="input-group">
+                <label for="emailAddress" class="input-label">
+                  <span>Email Address <span class="req">*</span></span>
+                </label>
+                <input type="email" id="emailAddress" name="emailAddress" class="input-field" placeholder="e.g. rahul@example.com" required aria-required="true" aria-describedby="emailError">
+                <span class="field-error-msg" id="emailError" role="alert"></span>
+              </div>
+
+              <!-- Field 3: Service Required -->
+              <div class="input-group">
+                <label for="serviceRequired" class="input-label">
+                  <span>Service Required <span class="req">*</span></span>
+                </label>
+                <select id="serviceRequired" name="serviceRequired" class="input-field" required aria-required="true" aria-describedby="serviceError">
+                  <option value="" disabled selected>Select a core service</option>
+                  <option value="Website Development">Website Development</option>
+                  <option value="Application Development">Application Development</option>
+                  <option value="AI-Powered WhatsApp Chatbot Development">AI-Powered WhatsApp Chatbot Development</option>
+                </select>
+                <span class="field-error-msg" id="serviceError" role="alert"></span>
+              </div>
+
+              <!-- Field 4: Project Budget (Optional) -->
+              <div class="input-group">
+                <label for="projectBudget" class="input-label">
+                  <span>Project Budget <span class="opt">(Optional)</span></span>
+                </label>
+                <input type="text" id="projectBudget" name="projectBudget" class="input-field" placeholder="e.g. ₹25,000 - ₹50,000 / Flexible">
+              </div>
+
+              <!-- Field 5: Project Description -->
+              <div class="input-group">
+                <label for="projectDescription" class="input-label">
+                  <span>Project Description <span class="req">*</span></span>
+                </label>
+                <textarea id="projectDescription" name="projectDescription" class="input-field" placeholder="Describe what you want to create, desired features, timeline, and goals..." required aria-required="true" aria-describedby="descError"></textarea>
+                <span class="field-error-msg" id="descError" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" id="submitBtn" style="width: 100%;">
+                Send Project Enquiry
+                <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+
+              <div class="form-disclaimer">
+                Clicking send pre-fills your email client with your enquiry details and presents a copyable summary.
+              </div>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       SECTION 9: FOOTER
+       ======================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-columns">
+        
+        <!-- Brand Summary -->
+        <div class="footer-company">
+          <a href="#home" class="brand" aria-label="SinhTech Solutions">
+            <div class="brand-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+                <rect width="36" height="36" rx="8" fill="#071426"/>
+                <rect x="0.75" y="0.75" width="34.5" height="34.5" rx="7.25" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+                <path d="M26 10H14C11.7909 10 10 11.7909 10 14C10 16.2091 11.7909 18 14 18H22C24.2091 18 26 19.7909 26 22C26 24.2091 24.2091 26 22 26H10" stroke="url(#logo_grad_foot)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="26" cy="10" r="2.5" fill="#2878F0"/>
+                <circle cx="10" cy="26" r="2.5" fill="#F59A35"/>
+                <defs>
+                  <linearGradient id="logo_grad_foot" x1="10" y1="10" x2="26" y2="26" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#2878F0"/>
+                    <stop offset="0.5" stop-color="#38BDF8"/>
+                    <stop offset="1" stop-color="#F59A35"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="brand-titles">
+              <span class="brand-name">SinhTech</span>
+              <span class="brand-sub">Solutions</span>
+            </div>
+          </a>
+          <p class="footer-about-text">
+            The digital services division of SinhTech. Building high-performance websites, custom applications, and intelligent AI-powered solutions.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <div class="footer-col-title">Quick Links</div>
+          <ul class="footer-nav-list">
+            <li><a href="#home" class="footer-nav-item">Home</a></li>
+            <li><a href="#services" class="footer-nav-item">Services</a></li>
+            <li><a href="#pricing" class="footer-nav-item">Pricing</a></li>
+            <li><a href="#about" class="footer-nav-item">About Us</a></li>
+            <li><a href="#process" class="footer-nav-item">Our Process</a></li>
+            <li><a href="#why-us" class="footer-nav-item">Why Choose Us</a></li>
+            <li><a href="#contact" class="footer-nav-item">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Core Services -->
+        <div>
+          <div class="footer-col-title">Core Services</div>
+          <ul class="footer-nav-list">
+            <li><a href="#services" class="footer-nav-item">Website Development</a></li>
+            <li><a href="#services" class="footer-nav-item">Application Development</a></li>
+            <li><a href="#services" class="footer-nav-item">AI WhatsApp Chatbots</a></li>
+          </ul>
+        </div>
+
+        <!-- Direct Contact -->
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <ul class="footer-nav-list">
+            <li>
+              <a href="mailto:sinhtech.team@gmail.com" class="footer-nav-item" style="display: inline-flex; align-items: center; gap: 6px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                sinhtech.team@gmail.com
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/919371360241?text=Hello%20SinhTech%20Solutions,%20I%20would%20like%20to%20discuss%20a%20digital%20project." target="_blank" rel="noopener noreferrer" class="footer-nav-item" style="display: inline-flex; align-items: center; gap: 6px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                +91 93713 60241
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/sinh_techofficial/" target="_blank" rel="noopener noreferrer" class="footer-nav-item" style="display: inline-flex; align-items: center; gap: 6px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                @sinh_techofficial
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom-bar">
+        <div>
+          &copy; 2026 SinhTech Solutions. All rights reserved.
+        </div>
+        <div class="footer-brand-tagline">
+          Part of SinhTech | Innovate. Automate. Grow.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       Accessible Submission Confirmation Modal
+       ======================================================================== -->
+  <div class="modal-backdrop" id="submissionModal" role="dialog" aria-modal="true" aria-labelledby="modalHeading" aria-hidden="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close-icon" id="closeModalBtn" aria-label="Close modal dialog">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+
+      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: var(--space-4);">
+        <div style="width: 38px; height: 38px; border-radius: var(--radius-full); background: var(--color-electric-blue-subtle); color: var(--color-electric-blue); display: flex; align-items: center; justify-content: center;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </div>
+        <div>
+          <h3 id="modalHeading" style="font-size: 1.25rem;">Project Enquiry Formatted</h3>
+          <span style="font-size: 0.8125rem; color: var(--color-electric-blue);">Ready for transmission</span>
+        </div>
+      </div>
+
+      <p style="font-size: 0.875rem; color: var(--color-muted-text); margin-bottom: var(--space-4);">
+        Your default email program should have opened with the enquiry pre-filled. If it did not open automatically, copy the formatted message below or click "Open Email Client":
+      </p>
+
+      <pre id="enquiryPreviewText" style="background: #040A14; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: var(--space-4); font-family: var(--font-mono); font-size: 0.75rem; color: #CBD5E1; max-height: 180px; overflow-y: auto; white-space: pre-wrap; margin-bottom: var(--space-5);"></pre>
+
+      <div style="display: flex; gap: var(--space-3); flex-wrap: wrap;">
+        <button type="button" class="btn btn-secondary btn-sm" id="copyEnquiryBtn" style="flex: 1;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Copy to Clipboard
+        </button>
+        <a id="openEmailBtn" href="#" class="btn btn-primary btn-sm" style="flex: 1;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Open Email Client
+        </a>
+        <a id="openWhatsAppBtn" href="https://wa.me/919371360241" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" style="flex: 1;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vanilla JavaScript Scripts (Relative paths, zero CORS issues on file:///) -->
+  <script src="js/navigation.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/form.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
